@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# 로컬 환경 변수 (실제 API 키). .env.example은 템플릿이므로 커밋한다.
+.env*.local
+
+# phase execution outputs
+phases/**/phase*-output.json
+phases/**/step*-output.json

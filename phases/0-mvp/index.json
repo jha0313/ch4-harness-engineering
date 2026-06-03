@@ -16,7 +16,7 @@
       "status": "completed",
       "started_at": "2026-06-03T13:33:06+0900",
       "summary": "공유 타입(src/types/index.ts: VideoStat·TrendingVideo·ChannelAnalysis·Recommendation·AnalyzeResult)과 lib 순수 함수 3종을 TDD로 작성. parseHandle(input)→{kind:'handle'|'channelId',value}, extractKeywords(videos,max=3)→string[], rankTrending(candidates,limit=5)→TrendingVideo[]. vitest 도입(test 스크립트·vitest.config.ts alias), 20개 테스트 통과·build 타입 통과.",
-      "completed_at": "2026-06-03T13:38:14+0900"
+      "completed_at": "2026-06-03T13:39:14+0900"
     },
     {
       "step": 2,

@@ -48,7 +48,7 @@
       "status": "completed",
       "started_at": "2026-06-03T13:47:01+0900",
       "summary": "src/app/page.tsx를 Client Component(\"use client\")로 완성 — useState 4개(handle/loading/result:AnalyzeResult|null/error)로 입력→로딩→결과 3상태 전환(ADR-001, 외부 상태관리 없음). [분석하기]→fetch POST /api/analyze만 호출(외부 API·키 직접 접근 없음, CLAUDE.md CRITICAL), !res.ok 시 data.error를 사용자 친화 메시지로 표시. src/components/ 5개 생성: ChannelInput(입력+버튼, 로딩 중 비활성화), LoadingState(채널 수집→트렌딩 탐색→추천 생성 단계 표시), ChannelAnalysis(③A 주제·정체성·패턴), TrendingList(③B 제목·채널·조회수, youtube.com/watch?v={videoId} 새 탭), RecommendCard(③C 제목안·유형·이유·참고영상, 시각적 강조). 결과는 A→B→C 순서 렌더(PRD), 참고 영상은 trending videoId→title 맵으로 제목 표시. 무채색 베이스+포인트 red. build·lint·기존 20개 테스트 통과.",
-      "completed_at": "2026-06-03T13:49:00+0900"
+      "completed_at": "2026-06-03T13:49:49+0900"
     }
   ],
   "created_at": "2026-06-03T13:27:55+0900"

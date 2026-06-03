@@ -10,3 +10,6 @@ tsconfig.tsbuildinfo
 # phase execution outputs
 phases/**/phase*-output.json
 phases/**/step*-output.json
+
+# cron 스케줄 런타임 lock (세션 전용, 커밋 금지)
+.claude/scheduled_tasks.lock

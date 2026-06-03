@@ -24,7 +24,7 @@
       "status": "completed",
       "started_at": "2026-06-03T13:39:14+0900",
       "summary": "src/services/youtube.ts — fetch로 YouTube Data API v3 직접 호출(ADR-005). export: resolveChannel(input)→{channelId,title}(channels.list?part=snippet&id|forHandle, 실패 시 search.list type=channel 폴백), getRecentVideos(channelId,max=20)→VideoStat[](channels.list part=contentDetails로 uploads 재생목록→playlistItems.list→videos.list part=statistics,snippet), searchTrending(keywords,opts)→TrendingVideo[](search.list type=video&order=viewCount&publishedAfter(기본90일)→videos.list로 조회수 보강, 정렬·컷은 호출부 rankTrending 담당). 키는 process.env.YOUTUBE_API_KEY 전용·미설정 시 throw. build·lint 통과, 기존 20개 테스트 유지.",
-      "completed_at": "2026-06-02T21:41:36-0700"
+      "completed_at": "2026-06-03T13:42:16+0900"
     },
     {
       "step": 3,

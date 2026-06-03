@@ -40,7 +40,7 @@
       "status": "completed",
       "started_at": "2026-06-03T13:44:29+0900",
       "summary": "src/app/api/analyze/route.ts — POST 핸들러 하나로 ARCHITECTURE.md 데이터 흐름 조립(ADR-002: 엔드포인트 1개·외부 API는 서버 라우트에서만). 흐름: body.handle(빈값→400) → resolveChannel → getRecentVideos → extractKeywords → searchTrending → rankTrending(,5) → generateRecommendations → AnalyzeResult{analysis,trending,recommendations} Response.json. lib·service 로직 재구현 없이 조립만. 에러는 catch에서 메시지 매칭으로 3가지 매핑: 키 미설정→500, 채널 없음→404, 그 외 외부 호출 실패→502(원인 메시지). runtime='nodejs' 고정(Edge 금지). build·lint·기존 20개 테스트 통과.",
-      "completed_at": "2026-06-02T21:46:14-0700"
+      "completed_at": "2026-06-03T13:47:01+0900"
     },
     {
       "step": 5,
